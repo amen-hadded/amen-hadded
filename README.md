@@ -9,7 +9,11 @@ Computer science engineering student at **ENSI** (Tunisia), working on software,
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Audio watermarking](https://github.com/amen-hadded/audio-watermarking) | Hides a message in an audio file and reads it back without the original. Final-year project, S2T | Python, Flask, SciPy |
+| [Audio authenticity app](https://github.com/amen-hadded/audio-authenticity-app) | Detects synthetic audio, watermarks recordings and records proof of origin on a blockchain. Final-year project, S2T | Flutter, Flask, Solidity |
+| [Fall detection](https://github.com/amen-hadded/fall-detection) | Wearable sensor and camera with live alerts on a web dashboard. With Rane Belfayez | ESP32, TensorFlow, Node.js, Angular |
+| [Audio watermarking](https://github.com/amen-hadded/audio-watermarking) | Hides a message in an audio file and reads it back without the original | Python, Flask, SciPy |
+| [Image watermarking](https://github.com/amen-hadded/image-watermarking) | Finds a hidden identifier again after JPEG compression, noise or rotation | Python, OpenCV |
+| [Graph search and expert system](https://github.com/amen-hadded/graph-search-expert-system) | Diagnoses car faults, and shows nine search algorithms step by step | Python, Tkinter |
 | [Smart Pot](https://github.com/amen-hadded/SE) | Expert system that identifies succulents and plans their watering | Python, Tkinter |
 | [gRPC multi-client](https://github.com/amen-hadded/grpc-multi-client) | One Python server, three clients: Java, C++ and Android | gRPC, Protobuf |
 | [Restaurant management](https://github.com/amen-hadded/Restaurant) | Desktop app for tables, orders, stock and invoices. With Souhail Dridi | Java 17, JavaFX, SQLite |
