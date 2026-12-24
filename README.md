@@ -11,6 +11,7 @@ Computer science engineering student at **ENSI** (Tunisia), working on software,
 |---|---|---|
 | [Audio authenticity app](https://github.com/amen-hadded/audio-authenticity-app) | Detects synthetic audio, watermarks recordings and records proof of origin on a blockchain. Final-year project, S2T | Flutter, Flask, Solidity |
 | [Fall detection](https://github.com/amen-hadded/fall-detection) | Wearable sensor and camera with live alerts on a web dashboard. With Rane Belfayez | ESP32, TensorFlow, Node.js, Angular |
+| [Murmark](https://github.com/amen-hadded/murmark) | Hides a message in a sound so that it survives MP3, AAC, noise and cuts. Test bench in the browser | Python, NumPy, SciPy, JavaScript |
 | [Audio watermarking](https://github.com/amen-hadded/audio-watermarking) | Hides a message in an audio file and reads it back without the original | Python, Flask, SciPy |
 | [Image watermarking](https://github.com/amen-hadded/image-watermarking) | Finds a hidden identifier again after JPEG compression, noise or rotation | Python, OpenCV |
 | [Graph search and expert system](https://github.com/amen-hadded/graph-search-expert-system) | Diagnoses car faults, and shows nine search algorithms step by step | Python, Tkinter |
