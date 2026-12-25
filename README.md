@@ -9,6 +9,7 @@ Computer science engineering student at **ENSI** (Tunisia), working on software,
 
 | Project | What it does | Built with |
 |---|---|---|
+| [Is this voice real?](https://github.com/amen-hadded/is-this-voice-real) | Tells, while a voice is still speaking, whether it is a person or an AI. Runs offline, and learns a new AI voice on the spot | Python, PyTorch, ONNX Runtime, FastAPI |
 | [Audio authenticity app](https://github.com/amen-hadded/audio-authenticity-app) | Detects synthetic audio, watermarks recordings and records proof of origin on a blockchain. Final-year project, S2T | Flutter, Flask, Solidity |
 | [Fall detection](https://github.com/amen-hadded/fall-detection) | Wearable sensor and camera with live alerts on a web dashboard. With Rane Belfayez | ESP32, TensorFlow, Node.js, Angular |
 | [Murmark](https://github.com/amen-hadded/murmark) | Hides a message in a sound so that it survives MP3, AAC, noise and cuts. Test bench in the browser | Python, NumPy, SciPy, JavaScript |
