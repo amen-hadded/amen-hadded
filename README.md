@@ -19,7 +19,7 @@ Computer science engineering student at **ENSI** (Tunisia), working on software,
 | [Smart Pot](https://github.com/amen-hadded/SE) | Expert system that identifies succulents and plans their watering | Python, Tkinter |
 | [gRPC multi-client](https://github.com/amen-hadded/grpc-multi-client) | One Python server, three clients: Java, C++ and Android | gRPC, Protobuf |
 | [Restaurant management](https://github.com/amen-hadded/Restaurant) | Desktop app for tables, orders, stock and invoices. With Souhail Dridi | Java 17, JavaFX, SQLite |
-| [Amazon scraper](https://github.com/amen-hadded/scrapperamazon) | Command-line tool with filters, CSV export and 30 tests | Python, Selenium |
+| [list-scraper](https://github.com/amen-hadded/list-scraper) | Reads the list shown by a web page and gives it back as a table, in a window or a terminal: filters, comparison of several sites, Excel and CSV | Python, lxml, JavaScript |
 
 ### Experience
 
